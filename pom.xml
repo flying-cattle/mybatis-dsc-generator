@@ -40,7 +40,7 @@
 		<mysql-connector-java.version>8.0.15</mysql-connector-java.version>
 		<slf4j-api.version>1.7.26</slf4j-api.version>
 		<lombok.version>1.18.6</lombok.version>
-		<freemarker.version>2.3.28</freemarker.version>
+		<freemarker.version>2.3.35</freemarker.version>
 		<!-- 打包跳过单元测试 -->
 		<skipTests>true</skipTests>
 		<maven-source-plugin.version>3.0.1</maven-source-plugin.version>
